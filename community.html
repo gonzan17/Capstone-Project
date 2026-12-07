@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Community Hub | All About Snails</title>
+
+<style>
+@font-face {
+    font-family: CraftyGirls;
+    src: url("CraftyGirls-Regular.ttf");
+}
+
+body {
+    background-color: #FBE9FF;
+    font-family: Georgia, serif;
+    color: #2B120E;
+}
+
+#page {
+    width: 928px;
+    margin: 20px auto;
+    background-color: #FBE9FF;
+    border: 2px solid #FCA6FF;
+    box-shadow: 3px 4px 10px pink;
+    padding-bottom: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    background: #FCA6FF;
+}
+
+nav a {
+    font: 14pt CraftyGirls, sans-serif;
+    color: #54264F;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: white;
+    color: #E78BEA;
+}
+
+#banner-img {
+    width: 100%;
+    display: block;
+}
+
+h1 {
+    font: 48pt/1.0em CraftyGirls;
+    text-align: center;
+    text-shadow: 2px 3px 6px pink;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-family: CraftyGirls;
+    color: #2B120E;
+}
+
+#intro {
+    text-align: center;
+    font-size: 14pt;
+    line-height: 1.6;
+    width: 750px;
+    margin: 15px auto 25px;
+}
+
+#community {
+    width: 750px;
+    margin: 30px auto;
+}
+
+#post-box {
+    background-color: white;
+    border: 2px solid #FCA6FF;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 2px 3px 6px pink;
+}
+
+#post-box h2 {
+    font-size: 24pt;
+    margin-top: 5px;
+}
+
+#post-box p {
+    font-size: 12pt;
+}
+
+#avatar-choice {
+    margin: 15px 0;
+}
+
+#avatar-choice label {
+    font-family: CraftyGirls;
+    font-size: 15pt;
+}
+
+select {
+    padding: 8px;
+    border: 2px solid #FCA6FF;
+    border-radius: 15px;
+    font-family: Georgia;
+    font-size: 12pt;
+    background-color: white;
+    color: #2B120E;
+}
+
+textarea {
+    width: 90%;
+    height: 110px;
+    padding: 12px;
+    border: 2px solid #FCA6FF;
+    border-radius: 12px;
+    font-family: Georgia;
+    font-size: 12pt;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+textarea:focus,
+input:focus,
+select:focus {
+    outline: 2px solid #e98be9;
+}
+
+button {
+    background-color: #FCA6FF;
+    color: #2B120E;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-family: CraftyGirls;
+    font-size: 16pt;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e98be9;
+    color: #2B120E;
+}
+
+#posts {
+    margin-top: 30px;
+}
+
+.post {
+    background-color: white;
+    border: 2px solid #FCA6FF;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 2px 3px 6px pink;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.avatar {
+    font-size: 30pt;
+}
+
+.post h3 {
+    font-family: CraftyGirls;
+    font-size: 17pt;
+    margin: 0;
+}
+
+.post p {
+    font-size: 12pt;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.reactions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.reactions button {
+    font-family: Georgia;
+    font-size: 12pt;
+    padding: 8px 15px;
+    background-color: #FBE9FF;
+    border: 1px solid #FCA6FF;
+}
+
+.reactions button:hover {
+    background-color: #FCA6FF;
+    color: #2B120E;
+}
+
+#empty-message {
+    text-align: center;
+    font-family: CraftyGirls;
+    font-size: 18pt;
+    margin: 35px 0;
+}
+
+footer {
+    text-align: center;
+    font-family: CraftyGirls;
+    margin-top: 35px;
+    font-size: 13pt;
+}
+</style>
+</head>
+
+<body>
+
+<div id="page">
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="community.html">Community</a>
+    <a href="newsletter.html">SnailMail</a>
+</nav>
+
+<h1>Community Hub</h1>
+
+<div id="intro">
+    <p>
+        Welcome to our little corner of the internet!
+        Meet fellow snail enthusiasts, share your thoughts,
+        and leave a little message for the community.
+    </p>
+</div>
+
+<div id="community">
+
+    <div id="post-box">
+
+        <h2>Leave a Little Message!</h2>
+
+        <p>
+            Share a fun fact, a thought, or simply say hello!
+            You can post anonymously using one of our
+            adorable snail friends.
+        </p>
+
+        <form id="post-form">
+
+            <div id="avatar-choice">
+                <label for="avatar">Choose your little friend:</label>
+                <br><br>
+
+                <select id="avatar">
+                    <option value="🐌">🐌 Snail</option>
+                    <option value="🐌🌸">🐌🌸 Flower Snail</option>
+                    <option value="🐌🍄">🐌🍄 Mushroom Snail</option>
+                    <option value="🐌⭐">🐌⭐ Star Snail</option>
+                    <option value="🐌💜">🐌💜 Purple Snail</option>
+                </select>
+            </div>
+
+            <textarea
+                id="message"
+                placeholder="Write your message here..."
+                maxlength="500"
+                required
+            ></textarea>
+
+            <p id="character-count">0 / 500 characters</p>
+
+            <button type="submit">Post Message!</button>
+
+        </form>
+
+    </div>
+
+    <div id="posts">
+
+        <h2>Messages from the Community</h2>
+
+        <div id="empty-message">
+            No messages yet! Be the first to leave a little note. 🐌
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 The World of Snails</p>
+</footer>
+
+</div>
+
+<script>
+const form = document.getElementById("post-form");
+const messageInput = document.getElementById("message");
+const avatarInput = document.getElementById("avatar");
+const posts = document.getElementById("posts");
+const characterCount = document.getElementById("character-count");
+const emptyMessage = document.getElementById("empty-message");
+
+messageInput.addEventListener("input", function() {
+    characterCount.textContent =
+        messageInput.value.length + " / 500 characters";
+});
+
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const message = messageInput.value.trim();
+
+    if (message === "") {
+        return;
+    }
+
+    emptyMessage.style.display = "none";
+
+    const post = document.createElement("div");
+    post.className = "post";
+
+    const header = document.createElement("div");
+    header.className = "post-header";
+
+    const avatar = document.createElement("span");
+    avatar.className = "avatar";
+    avatar.textContent = avatarInput.value;
+
+    const heading = document.createElement("h3");
+    heading.textContent = "Anonymous Snail";
+
+    header.appendChild(avatar);
+    header.appendChild(heading);
+
+    const postText = document.createElement("p");
+    postText.textContent = message;
+
+    const reactions = document.createElement("div");
+    reactions.className = "reactions";
+
+    const heartButton = document.createElement("button");
+    heartButton.type = "button";
+    heartButton.textContent = "❤️ 0";
+
+    const snailButton = document.createElement("button");
+    snailButton.type = "button";
+    snailButton.textContent = "🐌 0";
+
+    heartButton.addEventListener("click", function() {
+        const count = Number(heartButton.dataset.count || 0) + 1;
+        heartButton.dataset.count = count;
+        heartButton.textContent = "❤️ " + count;
+    });
+
+    snailButton.addEventListener("click", function() {
+        const count = Number(snailButton.dataset.count || 0) + 1;
+        snailButton.dataset.count = count;
+        snailButton.textContent = "🐌 " + count;
+    });
+
+    reactions.appendChild(heartButton);
+    reactions.appendChild(snailButton);
+
+    post.appendChild(header);
+    post.appendChild(postText);
+    post.appendChild(reactions);
+
+    posts.insertBefore(post, posts.children[1]);
+
+    messageInput.value = "";
+    characterCount.textContent = "0 / 500 characters";
+});
+</script>
+
+</body>
+</html>
